@@ -1,10 +1,10 @@
 window.SAVECHECK_BROCHURES = {
-  "for_date": "2026-12-30",
-  "week_label": "30.12 – 3.1.2027",
+  "for_date": "2026-12-31",
+  "week_label": "31.12 – 3.1.2027",
   "chains": [
     {
       "chain": "Lidl",
-      "total_promos": 56,
+      "total_promos": 55,
       "items": [
         {
           "name": "Картофи, четкани на кг",
@@ -119,18 +119,18 @@ window.SAVECHECK_BROCHURES = {
           "category": "50"
         },
         {
-          "name": "Картофи, сладки на кг",
-          "price": 1.59,
-          "retail": 2.89,
-          "claimed_pct": 45,
-          "category": "61"
-        },
-        {
           "name": "Свински врат с кост XXL",
           "price": 1.99,
           "retail": 3.65,
           "claimed_pct": 45,
           "category": "21"
+        },
+        {
+          "name": "Картофи, сладки на кг",
+          "price": 1.59,
+          "retail": 2.89,
+          "claimed_pct": 45,
+          "category": "61"
         },
         {
           "name": "Parodontax Четка за зъбиExp.Ext.Sof",
@@ -154,21 +154,7 @@ window.SAVECHECK_BROCHURES = {
           "category": "5"
         },
         {
-          "name": "7Days Макс какао",
-          "price": 0.53,
-          "retail": 0.81,
-          "claimed_pct": 35,
-          "category": "67"
-        },
-        {
           "name": "7Days Max лешник",
-          "price": 0.53,
-          "retail": 0.81,
-          "claimed_pct": 35,
-          "category": "67"
-        },
-        {
-          "name": "7Days Double ванил.-вишна",
           "price": 0.53,
           "retail": 0.81,
           "claimed_pct": 35,
@@ -182,11 +168,32 @@ window.SAVECHECK_BROCHURES = {
           "category": "67"
         },
         {
+          "name": "7Days Double ванил.-вишна",
+          "price": 0.53,
+          "retail": 0.81,
+          "claimed_pct": 35,
+          "category": "67"
+        },
+        {
+          "name": "7Days Макс какао",
+          "price": 0.53,
+          "retail": 0.81,
+          "claimed_pct": 35,
+          "category": "67"
+        },
+        {
           "name": "Кафе еспресо бар",
           "price": 2.29,
           "retail": 3.49,
           "claimed_pct": 34,
           "category": "70"
+        },
+        {
+          "name": "Пилешки/ Пуешки гърди XXL SK8",
+          "price": 4.29,
+          "retail": 6.29,
+          "claimed_pct": 32,
+          "category": "27"
         },
         {
           "name": "Права баница със сирене",
@@ -196,9 +203,9 @@ window.SAVECHECK_BROCHURES = {
           "category": "68"
         },
         {
-          "name": "Белени домати 5 Brix (OHT 240 г)",
-          "price": 0.59,
-          "retail": 0.86,
+          "name": "Доматено пюре Рустика",
+          "price": 1.05,
+          "retail": 1.53,
           "claimed_pct": 31,
           "category": "48"
         },
@@ -210,18 +217,11 @@ window.SAVECHECK_BROCHURES = {
           "category": "9"
         },
         {
-          "name": "Доматено пюре Рустика",
-          "price": 1.05,
-          "retail": 1.53,
+          "name": "Белени домати 5 Brix (OHT 240 г)",
+          "price": 0.59,
+          "retail": 0.86,
           "claimed_pct": 31,
           "category": "48"
-        },
-        {
-          "name": "Бриош кроасан с шоколад",
-          "price": 0.69,
-          "retail": 0.99,
-          "claimed_pct": 30,
-          "category": "67"
         },
         {
           "name": "Krina Червен боб (ОНТ 400)",
@@ -229,6 +229,13 @@ window.SAVECHECK_BROCHURES = {
           "retail": 1.84,
           "claimed_pct": 30,
           "category": "46"
+        },
+        {
+          "name": "Бриош кроасан с шоколад",
+          "price": 0.69,
+          "retail": 0.99,
+          "claimed_pct": 30,
+          "category": "67"
         },
         {
           "name": "Точени кори одрински",
@@ -252,18 +259,18 @@ window.SAVECHECK_BROCHURES = {
           "category": "27"
         },
         {
-          "name": "Млечен зелен грах (ОНТ 450g)",
-          "price": 0.89,
-          "retail": 1.19,
-          "claimed_pct": 25,
-          "category": "47"
-        },
-        {
           "name": "Пушени свински ребра",
           "price": 6.89,
           "retail": 9.19,
           "claimed_pct": 25,
           "category": "27"
+        },
+        {
+          "name": "Млечен зелен грах (ОНТ 450g)",
+          "price": 0.89,
+          "retail": 1.19,
+          "claimed_pct": 25,
+          "category": "47"
         },
         {
           "name": "7 Days С.макс кроас. с как.п.",
@@ -273,13 +280,6 @@ window.SAVECHECK_BROCHURES = {
           "category": "67"
         },
         {
-          "name": "Сал.сирене от кр.мляко с пов.вод.съ",
-          "price": 5.99,
-          "retail": 7.69,
-          "claimed_pct": 22,
-          "category": "9"
-        },
-        {
           "name": "Ябълки червени Амброзина кг",
           "price": 2.19,
           "retail": 2.79,
@@ -287,11 +287,32 @@ window.SAVECHECK_BROCHURES = {
           "category": "53"
         },
         {
-          "name": "Пилешки/ Пуешки гърди XXL SK8",
-          "price": 4.99,
-          "retail": 6.29,
-          "claimed_pct": 21,
-          "category": "27"
+          "name": "Сал.сирене от кр.мляко с пов.вод.съ",
+          "price": 5.99,
+          "retail": 7.69,
+          "claimed_pct": 22,
+          "category": "9"
+        },
+        {
+          "name": "Свинска плешка без кост, цяло парче",
+          "price": 2.59,
+          "retail": 3.25,
+          "claimed_pct": 20,
+          "category": "18"
+        },
+        {
+          "name": "Боб",
+          "price": 3.19,
+          "retail": 3.99,
+          "claimed_pct": 20,
+          "category": "33"
+        },
+        {
+          "name": "Philicon Домати нарязани, 400 g",
+          "price": 0.65,
+          "retail": 0.81,
+          "claimed_pct": 20,
+          "category": "48"
         },
         {
           "name": "Спагети от твърда пшеница",
@@ -308,18 +329,11 @@ window.SAVECHECK_BROCHURES = {
           "category": "81"
         },
         {
-          "name": "Philicon Домати нарязани, 400 g",
-          "price": 0.65,
-          "retail": 0.81,
+          "name": "Jacobs Monarch кафе",
+          "price": 3.83,
+          "retail": 4.79,
           "claimed_pct": 20,
-          "category": "48"
-        },
-        {
-          "name": "Боб",
-          "price": 3.19,
-          "retail": 3.99,
-          "claimed_pct": 20,
-          "category": "33"
+          "category": "70"
         },
         {
           "name": "Четкани картофи в мрежа",
@@ -327,13 +341,6 @@ window.SAVECHECK_BROCHURES = {
           "retail": 0.49,
           "claimed_pct": 20,
           "category": "61"
-        },
-        {
-          "name": "Jacobs Monarch кафе",
-          "price": 3.83,
-          "retail": 4.79,
-          "claimed_pct": 20,
-          "category": "70"
         },
         {
           "name": "Шпек БУРГАС XXL",
@@ -371,13 +378,6 @@ window.SAVECHECK_BROCHURES = {
           "category": "9"
         },
         {
-          "name": "Железница Кашкавал от краве мляко",
-          "price": 8.25,
-          "retail": 9.71,
-          "claimed_pct": 15,
-          "category": "11"
-        },
-        {
           "name": "Био Ябълков оцет 5%",
           "price": 1.69,
           "retail": 1.99,
@@ -385,11 +385,11 @@ window.SAVECHECK_BROCHURES = {
           "category": "45"
         },
         {
-          "name": "Ябълки, розови Пинк Лейди на кг",
-          "price": 1.69,
-          "retail": 1.99,
+          "name": "Железница Кашкавал от краве мляко",
+          "price": 8.25,
+          "retail": 9.71,
           "claimed_pct": 15,
-          "category": "53"
+          "category": "11"
         },
         {
           "name": "Моркови на кг",
@@ -418,13 +418,6 @@ window.SAVECHECK_BROCHURES = {
           "retail": 5.31,
           "claimed_pct": 4,
           "category": "59"
-        },
-        {
-          "name": "Ябълки, червени, сладки на кг",
-          "price": 1.99,
-          "retail": 2.04,
-          "claimed_pct": 2,
-          "category": "53"
         },
         {
           "name": "Gliss Шампоан, различни видове",
@@ -476,6 +469,30 @@ window.SAVECHECK_BROCHURES = {
           "median_90": 0.49
         },
         {
+          "name": "Саяна Прясно мляко 3% 1л.",
+          "price": 1.29,
+          "retail": 1.84,
+          "claimed_pct": 30,
+          "category": "6",
+          "basket_id": "milk",
+          "verdict": "red",
+          "omnibus_pct": -6,
+          "min_30_prior": 1.02,
+          "median_90": 1.22
+        },
+        {
+          "name": "Белииса Кашкавал краве мляко 400 г",
+          "price": 3.59,
+          "retail": 5.09,
+          "claimed_pct": 29,
+          "category": "11",
+          "basket_id": "cheese",
+          "verdict": "red",
+          "omnibus_pct": -9,
+          "min_30_prior": 2.76,
+          "median_90": 3.305
+        },
+        {
           "name": "Верея Кисело мляко 3,6% 400г ЗНП",
           "price": 0.65,
           "retail": 0.89,
@@ -500,6 +517,18 @@ window.SAVECHECK_BROCHURES = {
           "median_90": 0.49
         },
         {
+          "name": "Маджаров Кисело Мляко 3,6%  400 гр ЗНП",
+          "price": 0.76,
+          "retail": 1.02,
+          "claimed_pct": 25,
+          "category": "7",
+          "basket_id": "yogurt",
+          "verdict": "red",
+          "omnibus_pct": 0,
+          "min_30_prior": 0.45,
+          "median_90": 0.49
+        },
+        {
           "name": "Маджаров Прясно мляко 3,6% 1 л",
           "price": 1.49,
           "retail": 1.99,
@@ -507,21 +536,9 @@ window.SAVECHECK_BROCHURES = {
           "category": "6",
           "basket_id": "milk",
           "verdict": "red",
-          "omnibus_pct": -22,
+          "omnibus_pct": -6,
           "min_30_prior": 1.02,
           "median_90": 1.22
-        },
-        {
-          "name": "Маджаров Кисело Мляко 3,6%  400 гр ЗНП",
-          "price": 0.79,
-          "retail": 1.02,
-          "claimed_pct": 23,
-          "category": "7",
-          "basket_id": "yogurt",
-          "verdict": "red",
-          "omnibus_pct": 0,
-          "min_30_prior": 0.45,
-          "median_90": 0.49
         },
         {
           "name": "Вита Баланс хляб Ръжен с цели зърна450 г",
@@ -536,100 +553,16 @@ window.SAVECHECK_BROCHURES = {
           "median_90": 0.61
         },
         {
-          "name": "KLC Gold мляно кафе RFA 250г",
-          "price": 3.45,
-          "retail": 4.34,
-          "claimed_pct": 21,
-          "category": "70",
-          "basket_id": "coffee",
-          "verdict": "red",
-          "omnibus_pct": -35,
-          "min_30_prior": 0.8,
-          "median_90": 2.55
-        },
-        {
-          "name": "Саяна Кисело мляко 3,6% 400 г",
-          "price": 0.75,
-          "retail": 0.95,
-          "claimed_pct": 21,
-          "category": "7",
-          "basket_id": "yogurt",
-          "verdict": "red",
-          "omnibus_pct": 0,
-          "min_30_prior": 0.45,
-          "median_90": 0.49
-        },
-        {
-          "name": "Milki Dream Кашкавал Краве 400г",
-          "price": 4.39,
-          "retail": 5.52,
+          "name": "K-Bio Банани кг",
+          "price": 1.99,
+          "retail": 2.49,
           "claimed_pct": 20,
-          "category": "11",
-          "basket_id": "cheese",
+          "category": "52",
+          "basket_id": "bananas",
           "verdict": "red",
-          "omnibus_pct": -33,
-          "min_30_prior": 2.76,
-          "median_90": 3.305
-        },
-        {
-          "name": "Тертер Сирене от краве мляко 700г",
-          "price": 5.9,
-          "retail": 7.41,
-          "claimed_pct": 20,
-          "category": "9",
-          "basket_id": "feta",
-          "verdict": "red",
-          "omnibus_pct": 0,
-          "min_30_prior": 4.99,
-          "median_90": 4.99
-        },
-        {
-          "name": "Саяна Прясно мляко 3% 1л.",
-          "price": 1.49,
-          "retail": 1.84,
-          "claimed_pct": 19,
-          "category": "6",
-          "basket_id": "milk",
-          "verdict": "red",
-          "omnibus_pct": -22,
-          "min_30_prior": 1.02,
-          "median_90": 1.22
-        },
-        {
-          "name": "Елена Кисело мляко 3,6% масл. 400 гр",
-          "price": 0.85,
-          "retail": 1.05,
-          "claimed_pct": 19,
-          "category": "7",
-          "basket_id": "yogurt",
-          "verdict": "red",
-          "omnibus_pct": 0,
-          "min_30_prior": 0.45,
-          "median_90": 0.49
-        },
-        {
-          "name": "Домлян Кисело мляко 3,6% 500г",
-          "price": 0.79,
-          "retail": 0.97,
-          "claimed_pct": 19,
-          "category": "7",
-          "basket_id": "yogurt",
-          "verdict": "red",
-          "omnibus_pct": 0,
-          "min_30_prior": 0.45,
-          "median_90": 0.49
-        },
-        {
-          "name": "Белииса Кисело мляко 3,6% 400 г",
-          "price": 0.69,
-          "retail": 0.84,
-          "claimed_pct": 18,
-          "category": "7",
-          "basket_id": "yogurt",
-          "verdict": "red",
-          "omnibus_pct": 0,
-          "min_30_prior": 0.45,
-          "median_90": 0.49
+          "omnibus_pct": -34,
+          "min_30_prior": 1.35,
+          "median_90": 1.49
         },
         {
           "name": "Симид Хляб Добруджа нарязан 830 гр",
@@ -642,6 +575,18 @@ window.SAVECHECK_BROCHURES = {
           "omnibus_pct": -7,
           "min_30_prior": 0.58,
           "median_90": 0.61
+        },
+        {
+          "name": "KLC Gold мляно кафе RFA 250г",
+          "price": 3.59,
+          "retail": 4.34,
+          "claimed_pct": 17,
+          "category": "70",
+          "basket_id": "coffee",
+          "verdict": "red",
+          "omnibus_pct": -41,
+          "min_30_prior": 0.8,
+          "median_90": 2.55
         },
         {
           "name": "Пилешко филе от гърди",
@@ -693,18 +638,6 @@ window.SAVECHECK_BROCHURES = {
         },
         {
           "name": "NN Хляб бял 650 гр",
-          "price": 0.65,
-          "retail": 0.76,
-          "claimed_pct": 14,
-          "category": "1",
-          "basket_id": "bread",
-          "verdict": "red",
-          "omnibus_pct": -7,
-          "min_30_prior": 0.58,
-          "median_90": 0.61
-        },
-        {
-          "name": "NN Хляб бял нарязан 650 г",
           "price": 0.65,
           "retail": 0.76,
           "claimed_pct": 14,
@@ -783,9 +716,45 @@ window.SAVECHECK_BROCHURES = {
           "category": "11",
           "basket_id": "cheese",
           "verdict": "red",
-          "omnibus_pct": -33,
+          "omnibus_pct": -9,
           "min_30_prior": 2.76,
           "median_90": 3.305
+        },
+        {
+          "name": "Dallmayr Espresso Doro мляно кафе 250г",
+          "price": 7.35,
+          "retail": 8.18,
+          "claimed_pct": 10,
+          "category": "70",
+          "basket_id": "coffee",
+          "verdict": "red",
+          "omnibus_pct": -41,
+          "min_30_prior": 0.8,
+          "median_90": 2.55
+        },
+        {
+          "name": "Dallmayr Класик мляно кафе 250г",
+          "price": 6.59,
+          "retail": 7.31,
+          "claimed_pct": 10,
+          "category": "70",
+          "basket_id": "coffee",
+          "verdict": "red",
+          "omnibus_pct": -41,
+          "min_30_prior": 0.8,
+          "median_90": 2.55
+        },
+        {
+          "name": "Dallmayr Monaco мляно кафе мет.кутия200г",
+          "price": 8.75,
+          "retail": 9.71,
+          "claimed_pct": 10,
+          "category": "70",
+          "basket_id": "coffee",
+          "verdict": "red",
+          "omnibus_pct": -41,
+          "min_30_prior": 0.8,
+          "median_90": 2.55
         },
         {
           "name": "Саяна кашкавал от краве мляко БДС 400гр",
@@ -795,7 +764,7 @@ window.SAVECHECK_BROCHURES = {
           "category": "11",
           "basket_id": "cheese",
           "verdict": "red",
-          "omnibus_pct": -33,
+          "omnibus_pct": -9,
           "min_30_prior": 2.76,
           "median_90": 3.305
         },
@@ -836,6 +805,42 @@ window.SAVECHECK_BROCHURES = {
           "median_90": 1.99
         },
         {
+          "name": "Домати кг",
+          "price": 1.99,
+          "retail": null,
+          "claimed_pct": null,
+          "category": "54",
+          "basket_id": "tomatoes",
+          "verdict": "red",
+          "omnibus_pct": -5,
+          "min_30_prior": 1.69,
+          "median_90": 1.89
+        },
+        {
+          "name": "Краставици кг",
+          "price": 1.99,
+          "retail": null,
+          "claimed_pct": null,
+          "category": "58",
+          "basket_id": "cucumber",
+          "verdict": "red",
+          "omnibus_pct": -11,
+          "min_30_prior": 1.79,
+          "median_90": 1.79
+        },
+        {
+          "name": "Ябълки Гала кг",
+          "price": 0.99,
+          "retail": 1.79,
+          "claimed_pct": 45,
+          "category": "53",
+          "basket_id": "apple",
+          "verdict": "green",
+          "omnibus_pct": 38,
+          "min_30_prior": 0.49,
+          "median_90": 0.79
+        },
+        {
           "name": "Ябълки червени кг",
           "price": 0.49,
           "retail": null,
@@ -844,7 +849,7 @@ window.SAVECHECK_BROCHURES = {
           "basket_id": "apple",
           "verdict": "green",
           "omnibus_pct": 38,
-          "min_30_prior": 0.59,
+          "min_30_prior": 0.49,
           "median_90": 0.79
         },
         {
@@ -856,7 +861,19 @@ window.SAVECHECK_BROCHURES = {
           "basket_id": "water",
           "verdict": "yellow",
           "omnibus_pct": 24,
-          "min_30_prior": 0.45,
+          "min_30_prior": 0.34,
+          "median_90": 0.45
+        },
+        {
+          "name": "Devin минерална вода 1,5л",
+          "price": 0.35,
+          "retail": 0.59,
+          "claimed_pct": 41,
+          "category": "73",
+          "basket_id": "water",
+          "verdict": "yellow",
+          "omnibus_pct": 24,
+          "min_30_prior": 0.34,
           "median_90": 0.45
         },
         {
@@ -881,6 +898,13 @@ window.SAVECHECK_BROCHURES = {
           "category": "46"
         },
         {
+          "name": "Портокали кг",
+          "price": 0.69,
+          "retail": 1.95,
+          "claimed_pct": 65,
+          "category": "51"
+        },
+        {
           "name": "Моркови кг",
           "price": 0.49,
           "retail": 1.29,
@@ -888,25 +912,18 @@ window.SAVECHECK_BROCHURES = {
           "category": "56"
         },
         {
-          "name": "Happy Fresh мокри кърпи 15бр. микс",
-          "price": 0.13,
-          "retail": 0.31,
-          "claimed_pct": 58,
-          "category": "84"
-        },
-        {
-          "name": "ION шоколад млечен с цели лешн. 100г",
-          "price": 1.15,
-          "retail": 2.55,
-          "claimed_pct": 55,
-          "category": "69"
-        },
-        {
           "name": "Nivea шампоан Diamond Gloss 400мл",
           "price": 2.9,
           "retail": 6.33,
           "claimed_pct": 54,
           "category": "82"
+        },
+        {
+          "name": "Happy Fresh мокри кърпи 15бр. микс",
+          "price": 0.15,
+          "retail": 0.31,
+          "claimed_pct": 52,
+          "category": "84"
         },
         {
           "name": "Schauma Men шампоан Sports Power 400 мл",
@@ -1007,6 +1024,13 @@ window.SAVECHECK_BROCHURES = {
           "category": "82"
         },
         {
+          "name": "Фермата пилешки кренвирш, нас. Кг",
+          "price": 2.19,
+          "retail": 4.45,
+          "claimed_pct": 51,
+          "category": "26"
+        },
+        {
           "name": "Лимони кг",
           "price": 0.99,
           "retail": 1.99,
@@ -1049,6 +1073,34 @@ window.SAVECHECK_BROCHURES = {
           "category": "79"
         },
         {
+          "name": "Мегдана Салам Телешки, 300 г.",
+          "price": 0.59,
+          "retail": 1.19,
+          "claimed_pct": 50,
+          "category": "27"
+        },
+        {
+          "name": "Мегдана Салам Хамбургски 300 г",
+          "price": 0.59,
+          "retail": 1.19,
+          "claimed_pct": 50,
+          "category": "27"
+        },
+        {
+          "name": "Мегдана Салам Камчия 300 г",
+          "price": 0.59,
+          "retail": 1.19,
+          "claimed_pct": 50,
+          "category": "27"
+        },
+        {
+          "name": "3/Фермата Луканка, вакуум 350 г",
+          "price": 3.39,
+          "retail": 6.79,
+          "claimed_pct": 50,
+          "category": "27"
+        },
+        {
           "name": "Баничка U-образна със сирене и извара120",
           "price": 0.45,
           "retail": 0.89,
@@ -1075,6 +1127,13 @@ window.SAVECHECK_BROCHURES = {
           "retail": 13.8,
           "claimed_pct": 49,
           "category": "43"
+        },
+        {
+          "name": "Segafredo Espresso Casa на зърна 1кг",
+          "price": 12.29,
+          "retail": 23.99,
+          "claimed_pct": 49,
+          "category": "71"
         },
         {
           "name": "Черни маслини Мамут 101/110, 2,5кг.",
@@ -1112,67 +1171,11 @@ window.SAVECHECK_BROCHURES = {
           "category": "61"
         },
         {
-          "name": "Черни маслини Услу,201-260кг",
-          "price": 3.69,
-          "retail": 6.64,
-          "claimed_pct": 44,
-          "category": "62"
-        },
-        {
-          "name": "Елена краве сирене вак. ~500 гр",
-          "price": 6.69,
-          "retail": 11.95,
-          "claimed_pct": 44,
-          "category": "9"
-        },
-        {
-          "name": "Маслини Гръцка салата 10 кг",
-          "price": 3.99,
-          "retail": 7.15,
-          "claimed_pct": 44,
-          "category": "62"
-        },
-        {
-          "name": "Каро бирен шампоан Classic 400 мл",
-          "price": 1.99,
-          "retail": 3.57,
-          "claimed_pct": 44,
-          "category": "82"
-        },
-        {
-          "name": "Каро кофеинов шампоан Classic 400 мл",
-          "price": 1.99,
-          "retail": 3.57,
-          "claimed_pct": 44,
-          "category": "82"
-        },
-        {
-          "name": "THE CHEFS Пасирани домати 500г",
-          "price": 0.99,
-          "retail": 1.73,
-          "claimed_pct": 43,
-          "category": "48"
-        },
-        {
-          "name": "Milka шоколад млечен Oreo Brownie 100г",
-          "price": 1.39,
-          "retail": 2.45,
-          "claimed_pct": 43,
-          "category": "69"
-        },
-        {
-          "name": "Milki Dream Кашкавал Краве 800г кръгъл",
-          "price": 5.69,
-          "retail": 9.75,
-          "claimed_pct": 42,
-          "category": "11"
-        },
-        {
-          "name": "Маслини Каламата Джъмбо 181/260,13кг",
-          "price": 5.19,
-          "retail": 8.89,
-          "claimed_pct": 42,
-          "category": "62"
+          "name": "Загорка Special пиво 5% 2л PET",
+          "price": 0.93,
+          "retail": 1.68,
+          "claimed_pct": 45,
+          "category": "74"
         }
       ]
     },
@@ -1291,8 +1294,8 @@ window.SAVECHECK_BROCHURES = {
         {
           "name": "КИСЕЛО МЛЯКО ВЕРЕЯ 2.9% 400ГР",
           "price": 0.65,
-          "retail": 0.92,
-          "claimed_pct": 29,
+          "retail": 0.89,
+          "claimed_pct": 27,
           "category": "7",
           "basket_id": "yogurt",
           "verdict": "red",
@@ -1373,18 +1376,6 @@ window.SAVECHECK_BROCHURES = {
           "median_90": 0.41
         },
         {
-          "name": "КИСЕЛО МЛЯКО 3.6% РАЛИЦА 400 ГР",
-          "price": 0.66,
-          "retail": 0.86,
-          "claimed_pct": 23,
-          "category": "7",
-          "basket_id": "yogurt",
-          "verdict": "red",
-          "omnibus_pct": 0,
-          "min_30_prior": 0.39,
-          "median_90": 0.41
-        },
-        {
           "name": "ПРЯСНО МЛЯКО 3% ВЕРЕЯ 1Л",
           "price": 1.33,
           "retail": 1.73,
@@ -1421,6 +1412,18 @@ window.SAVECHECK_BROCHURES = {
           "median_90": 0.41
         },
         {
+          "name": "ФЕРМЕРСКО КИСЕЛО МЛЯКО 3,6% 400Г ВЕДРАРЕ",
+          "price": 0.81,
+          "retail": 1.02,
+          "claimed_pct": 21,
+          "category": "7",
+          "basket_id": "yogurt",
+          "verdict": "red",
+          "omnibus_pct": 0,
+          "min_30_prior": 0.39,
+          "median_90": 0.41
+        },
+        {
           "name": "КИСЕЛО МЛЯКО 3,6% БАДЖАНАШКО 400Г",
           "price": 0.41,
           "retail": 0.51,
@@ -1445,9 +1448,9 @@ window.SAVECHECK_BROCHURES = {
           "median_90": 0.41
         },
         {
-          "name": "КИСЕЛО МЛЯКО 3.6% 400Г BILLA",
-          "price": 0.51,
-          "retail": 0.62,
+          "name": "КИСЕЛО МЛЯКО ЕЛ БИ БДС 3,6% 400ГР",
+          "price": 0.84,
+          "retail": 1.02,
           "claimed_pct": 18,
           "category": "7",
           "basket_id": "yogurt",
@@ -1457,10 +1460,10 @@ window.SAVECHECK_BROCHURES = {
           "median_90": 0.41
         },
         {
-          "name": "КИСЕЛО МЛЯКО ЕЛ БИ БДС 3,6% 400ГР",
-          "price": 0.85,
-          "retail": 1.02,
-          "claimed_pct": 17,
+          "name": "КИСЕЛО МЛЯКО 3.6% 400Г BILLA",
+          "price": 0.51,
+          "retail": 0.62,
+          "claimed_pct": 18,
           "category": "7",
           "basket_id": "yogurt",
           "verdict": "red",
@@ -1497,18 +1500,6 @@ window.SAVECHECK_BROCHURES = {
           "price": 2.5,
           "retail": 3.79,
           "claimed_pct": 34,
-          "category": "12",
-          "basket_id": "butter",
-          "verdict": "yellow",
-          "omnibus_pct": 29,
-          "min_30_prior": 0.99,
-          "median_90": 1.39
-        },
-        {
-          "name": "КРАВЕ МАСЛО САЯНА 125ГР",
-          "price": 1.69,
-          "retail": 2.45,
-          "claimed_pct": 31,
           "category": "12",
           "basket_id": "butter",
           "verdict": "yellow",
@@ -1577,18 +1568,6 @@ window.SAVECHECK_BROCHURES = {
           "median_90": 1.68
         },
         {
-          "name": "КАШКАВАЛ ОТ КР.МЛЯКО BILLA PREMIUM 400Г",
-          "price": 5.99,
-          "retail": 7.38,
-          "claimed_pct": 19,
-          "category": "11",
-          "basket_id": "cheese",
-          "verdict": "yellow",
-          "omnibus_pct": -14,
-          "min_30_prior": 3.59,
-          "median_90": 3.99
-        },
-        {
           "name": "КАШКАВАЛ ОТ КРАВЕ МЛЯКО БЕЛИИСА 400Г",
           "price": 5.99,
           "retail": 7.15,
@@ -1621,13 +1600,6 @@ window.SAVECHECK_BROCHURES = {
         },
         {
           "name": "SOC ПРЕСЕН ПИЛЕШКИ БУТ ЦЯЛ БГ",
-          "price": 1.29,
-          "retail": 3.06,
-          "claimed_pct": 58,
-          "category": "17"
-        },
-        {
-          "name": "120 ПРЕСЕН ПИЛЕШКИ БУТ ЦЯЛ БГ",
           "price": 1.29,
           "retail": 3.06,
           "claimed_pct": 58,
@@ -1667,13 +1639,6 @@ window.SAVECHECK_BROCHURES = {
           "retail": 5.11,
           "claimed_pct": 53,
           "category": "17"
-        },
-        {
-          "name": "107 ШПЕК САНДВИЧ ОРЕХИТЕ 210ГР",
-          "price": 2.79,
-          "retail": 5.69,
-          "claimed_pct": 51,
-          "category": "28"
         },
         {
           "name": "КАШКАВАЛ ОТ КРАВЕ МЛЯКО ЛЕСИДРЕН 350 ГР",
@@ -1802,13 +1767,6 @@ window.SAVECHECK_BROCHURES = {
           "category": "5"
         },
         {
-          "name": "177 СВИНСКИ ВРАТ С КОСТ",
-          "price": 3.99,
-          "retail": 6.99,
-          "claimed_pct": 43,
-          "category": "21"
-        },
-        {
           "name": "400ГР ДОМАТИ НА КУБЧЕТА DERONI",
           "price": 0.75,
           "retail": 1.32,
@@ -1823,25 +1781,18 @@ window.SAVECHECK_BROCHURES = {
           "category": "21"
         },
         {
+          "name": "177 СВИНСКИ ВРАТ С КОСТ",
+          "price": 3.99,
+          "retail": 6.99,
+          "claimed_pct": 43,
+          "category": "21"
+        },
+        {
           "name": "177 MAP СВИНСКИ ВРАТ С КОСТ",
           "price": 3.99,
           "retail": 6.99,
           "claimed_pct": 43,
           "category": "21"
-        },
-        {
-          "name": "MAP СВИНСКИ ВРАТ С КОСТ НАРЯЗАН БГ",
-          "price": 3.99,
-          "retail": 6.99,
-          "claimed_pct": 43,
-          "category": "21"
-        },
-        {
-          "name": "160 ШУНКА+ПИЛ. ФИЛЕ+СВИН. ФИЛЕ СЛАЙС",
-          "price": 2.99,
-          "retail": 5.11,
-          "claimed_pct": 41,
-          "category": "27"
         },
         {
           "name": "КАШКАВАЛ ОТ КРАВЕ МЛЯКО НАБОРЪ 800 ГР",
@@ -1918,6 +1869,48 @@ window.SAVECHECK_BROCHURES = {
           "price": 0.99,
           "retail": 1.63,
           "claimed_pct": 39,
+          "category": "27"
+        },
+        {
+          "name": "500Г ЛЮТЕНИЦА ЕДРОСМЛЯНА БДЗ DERONI",
+          "price": 2.55,
+          "retail": 4.09,
+          "claimed_pct": 38,
+          "category": "49"
+        },
+        {
+          "name": "510Г ЛЮТЕНИЦА ЕДРОСМЛЯНА С КИМИОН DERONI",
+          "price": 2.55,
+          "retail": 4.09,
+          "claimed_pct": 38,
+          "category": "49"
+        },
+        {
+          "name": "520ГР ДОМАШНА ЛЮТЕНИЦА ЕДРОСМЛЯНА DERONI",
+          "price": 2.55,
+          "retail": 4.09,
+          "claimed_pct": 38,
+          "category": "49"
+        },
+        {
+          "name": "БЕЛ ШПЕК САНДВИЧ СЛАЙС ПЕРЕЛИК",
+          "price": 9.69,
+          "retail": 15.69,
+          "claimed_pct": 38,
+          "category": "28"
+        },
+        {
+          "name": "ТА ЧЕШКА ШУНКА ТАНДЕМ",
+          "price": 12.97,
+          "retail": 20.96,
+          "claimed_pct": 38,
+          "category": "27"
+        },
+        {
+          "name": "ТАНДЕМ ВИЕНСКА ШУНКА",
+          "price": 12.97,
+          "retail": 20.45,
+          "claimed_pct": 37,
           "category": "27"
         }
       ]
@@ -1999,57 +1992,9 @@ window.SAVECHECK_BROCHURES = {
           "median_90": 0.57
         },
         {
-          "name": "СИРЕНЕ ОТ КРАВЕ МЛЯКО PRESIDENT 330 ГР КУТИЯ",
-          "price": 4.73,
-          "retail": 5.99,
-          "claimed_pct": 21,
-          "category": "9",
-          "basket_id": "feta",
-          "verdict": "yellow",
-          "omnibus_pct": 0,
-          "min_30_prior": 2.37,
-          "median_90": 2.37
-        },
-        {
-          "name": "СИРЕНЕ ОТ КРАВЕ МЛЯКО PRESIDENT 770 ГР КУТИЯ",
-          "price": 9.91,
-          "retail": 12.55,
-          "claimed_pct": 21,
-          "category": "9",
-          "basket_id": "feta",
-          "verdict": "yellow",
-          "omnibus_pct": 0,
-          "min_30_prior": 2.37,
-          "median_90": 2.37
-        },
-        {
           "name": "СИРЕНЕ КРАВЕ 500 ГР МАДЖАРОВ ЗНП КУТИЯ РП",
           "price": 6.29,
           "retail": 7.92,
-          "claimed_pct": 21,
-          "category": "9",
-          "basket_id": "feta",
-          "verdict": "yellow",
-          "omnibus_pct": 0,
-          "min_30_prior": 2.37,
-          "median_90": 2.37
-        },
-        {
-          "name": "СИРЕНЕ КРАВЕ PRESIDENT САЛАКИС 500 ГР КУТИЯ",
-          "price": 6.7,
-          "retail": 8.48,
-          "claimed_pct": 21,
-          "category": "9",
-          "basket_id": "feta",
-          "verdict": "yellow",
-          "omnibus_pct": 0,
-          "min_30_prior": 2.37,
-          "median_90": 2.37
-        },
-        {
-          "name": "СИРЕНЕ КРАВЕ PRESIDENT САЛАКИС 250 ГР КУТИЯ",
-          "price": 3.63,
-          "retail": 4.6,
           "claimed_pct": 21,
           "category": "9",
           "basket_id": "feta",
@@ -2239,30 +2184,6 @@ window.SAVECHECK_BROCHURES = {
           "median_90": 2.37
         },
         {
-          "name": "СИРЕНЕ ОТ КРАВЕ МЛЯКО ДЕСТАН СТАНДАРТ 400 ГР ВАККУМ ДАР",
-          "price": 4.89,
-          "retail": 5.63,
-          "claimed_pct": 13,
-          "category": "9",
-          "basket_id": "feta",
-          "verdict": "yellow",
-          "omnibus_pct": 0,
-          "min_30_prior": 2.37,
-          "median_90": 2.37
-        },
-        {
-          "name": "СИРЕНЕ КРАВЕ МОЕ ТВОЕ НАШЕ 400 Г ВАКУУМ ДАР",
-          "price": 3.79,
-          "retail": 4.3,
-          "claimed_pct": 12,
-          "category": "9",
-          "basket_id": "feta",
-          "verdict": "yellow",
-          "omnibus_pct": 0,
-          "min_30_prior": 2.37,
-          "median_90": 2.37
-        },
-        {
           "name": "САКАРЕЛА ДОМАШНО САЛАМУРЕНО СИРЕНЕ ОТ КРАВЕ МЛЯКО Б-Я ДАР",
           "price": 7.99,
           "retail": 9.09,
@@ -2273,30 +2194,6 @@ window.SAVECHECK_BROCHURES = {
           "omnibus_pct": 0,
           "min_30_prior": 2.37,
           "median_90": 2.37
-        },
-        {
-          "name": "СИРЕНЕ ОТ КРАВЕ МЛЯКО САЯНА ЗНП 700 ГР ВАКУУМ",
-          "price": 6.74,
-          "retail": 7.57,
-          "claimed_pct": 11,
-          "category": "9",
-          "basket_id": "feta",
-          "verdict": "yellow",
-          "omnibus_pct": 0,
-          "min_30_prior": 2.37,
-          "median_90": 2.37
-        },
-        {
-          "name": "КАШКАВАЛ ОТ КРАВЕ МЛЯКО САЯНА БДС 400 ГР ВАКУУМ",
-          "price": 6.22,
-          "retail": 6.99,
-          "claimed_pct": 11,
-          "category": "11",
-          "basket_id": "cheese",
-          "verdict": "yellow",
-          "omnibus_pct": 0,
-          "min_30_prior": 2.92,
-          "median_90": 4.25
         },
         {
           "name": "КАШКАВАЛ ОТ КРАВЕ МЛЯКО YORUKOGLU 400 Г ВАКУУМ",
@@ -2550,6 +2447,13 @@ window.SAVECHECK_BROCHURES = {
           "category": "71"
         },
         {
+          "name": "ЯБЪЛКИ ФУДЖИ КЛАС I ПР-Д ИТАЛИЯ КГ ДАР",
+          "price": 1.79,
+          "retail": 2.99,
+          "claimed_pct": 40,
+          "category": "53"
+        },
+        {
           "name": "ВРАТ СВИНСКИ БЕЗ КОСТ ПРОИЗХОД БЪЛГАРИЯ САРАЙ РАЗЛОГ",
           "price": 4.99,
           "retail": 8.18,
@@ -2613,6 +2517,20 @@ window.SAVECHECK_BROCHURES = {
           "category": "21"
         },
         {
+          "name": "БУТ СВИНСКИ БЕЗ КОСТ ПРОИЗХОД БЪЛГАРИЯ МК ЛОВЕЧ",
+          "price": 4.49,
+          "retail": 6.99,
+          "claimed_pct": 36,
+          "category": "19"
+        },
+        {
+          "name": "БУТ СВИНСКИ БЕЗ КОСТ ПРОИЗХОД БЪЛГАРИЯ",
+          "price": 4.49,
+          "retail": 6.99,
+          "claimed_pct": 36,
+          "category": "19"
+        },
+        {
           "name": "ВРАТ СВИНСКИ БЕЗ КОСТ ПРОИЗХОД БЪЛГАРИЯ БУЛМЕС",
           "price": 4.99,
           "retail": 7.79,
@@ -2660,6 +2578,41 @@ window.SAVECHECK_BROCHURES = {
           "retail": 7.39,
           "claimed_pct": 35,
           "category": "82"
+        },
+        {
+          "name": "ЧЕТКА ЗА ЗЪБИ COLGATE 360 BLACK MEDIUM 2БР",
+          "price": 2.89,
+          "retail": 4.34,
+          "claimed_pct": 33,
+          "category": "80"
+        },
+        {
+          "name": "ЧЕТКА ЗА ЗЪБИ COLGATE 360 MEDIUM 2БР",
+          "price": 2.89,
+          "retail": 4.34,
+          "claimed_pct": 33,
+          "category": "80"
+        },
+        {
+          "name": "*БОБ NEOM БЯЛ В ДОМАТЕН СОС 400 ГР КОНСЕРВА",
+          "price": 0.99,
+          "retail": 1.48,
+          "claimed_pct": 33,
+          "category": "46"
+        },
+        {
+          "name": "КАФЕ L OR ESPRESSO FORZA 1 КГ ЗЪРНА *",
+          "price": 23.99,
+          "retail": 35.79,
+          "claimed_pct": 33,
+          "category": "71"
+        },
+        {
+          "name": "КАША GERBER МЛЕЧНА ЙОГУРТ БАНАН КРУША 240 Г 8+ МЕС",
+          "price": 3.06,
+          "retail": 4.59,
+          "claimed_pct": 33,
+          "category": "63"
         }
       ]
     },
